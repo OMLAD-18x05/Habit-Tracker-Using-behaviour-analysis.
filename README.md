@@ -105,3 +105,9 @@ Open: http://localhost:5173
 curl http://localhost:8000/health
 # {"status": "ok"}
 ```
+How to start the app:
+1. Backend: `cd c:\Users\OM\OneDrive\Desktop\mini project\Habit_tracker\backend`
+`.\venv\Scripts\activate`
+`uvicorn app.main:app --reload`
+
+2. Frontend: `cd c:\Users\OM\OneDrive\Desktop\mini project\Habit_tracker\frontend | npm run dev`

@@ -2,7 +2,7 @@ import { useState } from "react";
 import CorrelationMatrix from "./CorrelationMatrix.jsx";
 
 const COLORS  = ["#f97316","#38bdf8","#a78bfa","#34d399","#fb7185","#fbbf24","#e879f9","#22d3ee"];
-const EMOJIS  = ["🏃","📚","🧘","🚿","💪","🎯","✍️","🥗","💤","🎸","🧪","🏋️"];
+const EMOJIS  = ["🏃","📚","🧘","🚿","💪","🎯","✍️","🥗","💤","🎸","🧪","🏋️","🏊"];
 
 const Card = ({ children, style = {} }) => (
   <div style={{

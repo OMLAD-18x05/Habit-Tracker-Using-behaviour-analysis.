@@ -1,4 +1,4 @@
-const COLORS = {
+ const COLORS = {
   Struggling: { bg: "#7f1d1d88", text: "#fca5a5", border: "#7f1d1d" },
   Building:   { bg: "#1e3a5f88", text: "#7dd3fc", border: "#1e3a5f" },
   Consistent: { bg: "#14532d88", text: "#86efac", border: "#14532d" },
